@@ -26,7 +26,7 @@ const Button: React.FC<ButtonProps> = ({
       if (value === CellValue.Bomb) {
         return (
           <span role="img" aria-label="bomb">
-            💣
+            ✹
           </span>
         );
       } else if (value === CellValue.None) {
@@ -36,7 +36,7 @@ const Button: React.FC<ButtonProps> = ({
     } else if (state === CellState.Flagged) {
       return (
         <span role="img" aria-label="flag">
-          🏴‍☠️
+          ⚑
         </span>
       );
     }

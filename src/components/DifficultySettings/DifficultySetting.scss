@@ -1,8 +1,4 @@
-.difficultySettings {
-    display: flex;
-    justify-content: flex-end;
-}
-.settingBtn {
-    text-transform: capitalize;
-    margin: 1px
-}
+.difficultySettings { display: flex; flex-wrap: wrap; gap: 5px; }
+.settingBtn { color: #354b46; background: #d5dbd1; border: 2px solid; border-color: #f8faf2 #788b80 #788b80 #f8faf2; padding: 8px 13px; text-transform: capitalize; font-size: 11px; font-weight: bold; cursor: pointer; }
+.settingBtn:hover { background: #e5e9dc; }
+.settingBtn.is-selected { color: #f6f5e7; background: #345d54; border-color: #1c3833 #aabbb0 #aabbb0 #1c3833; }

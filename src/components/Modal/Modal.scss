@@ -1,2 +1,23 @@
-@import "../../styles/index.scss";
-
+.scores-modal { width: min(420px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; color: #203b37; background: #c4c9c4; border: 3px solid; border-color: #f5f7ee #495a59 #495a59 #f5f7ee; box-shadow: 8px 8px 0 #0d292f88; }
+.scores-modal::backdrop { background: #102c30b8; }
+.scores-modal__titlebar { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: linear-gradient(90deg, #193f43, #30636a); color: #f6f4dc; padding: 6px 8px 6px 12px; font-size: 11px; font-weight: bold; letter-spacing: .08em; }
+.scores-modal__titlebar button { width: 25px; height: 24px; border: 2px solid; border-color: #fff #536562 #536562 #fff; background: #d5d9cf; color: #263e37; font-size: 18px; line-height: 1; cursor: pointer; }
+.scores-modal__content { padding: 24px; }
+.scores-modal__eyebrow { color: #526865; font: bold 11px 'Courier New', monospace; letter-spacing: .12em; margin: 0 0 8px; }
+.scores-modal h2 { font: 34px/1 Georgia, serif; letter-spacing: -.04em; margin: 0; }
+.scores-modal h2 span { color: #ae6544; }
+.scores-modal__intro { color: #52615d; font-size: 13px; line-height: 1.5; margin: 10px 0 20px; }
+.scores-modal__table { border: 2px solid; border-color: #75887b #eef2e7 #eef2e7 #75887b; background: #d8dfd3; padding: 4px 12px; }
+.scores-modal__row { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 11px 0; border-bottom: 1px solid #aab8aa; font-size: 13px; }
+.scores-modal__row:last-child { border: 0; }
+.scores-modal__row strong { font: bold 16px 'Courier New', monospace; color: #345d54; text-transform: none; }
+.scores-modal__done { display: block; margin: 20px 0 0 auto; padding: 8px 23px; background: #d5dbd1; color: #354b46; border: 2px solid; border-color: #f8faf2 #788b80 #788b80 #f8faf2; font-weight: bold; cursor: pointer; }
+.win-difficulty { text-transform: capitalize; }
+.win-label { display: block; margin-bottom: 6px; color: #304b42; font-size: 13px; font-weight: bold; }
+.win-input { display: block; width: 100%; min-height: 42px; padding: 8px 10px; background: #f2f3e9; color: #203b37; border: 2px solid; border-color: #75887b #eef2e7 #eef2e7 #75887b; font: 16px Tahoma, sans-serif; }
+.win-help { color: #52615d; font-size: 12px; line-height: 1.5; }
+.win-error { color: #8c2e20; font-size: 13px; font-weight: bold; }
+.win-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.win-actions .scores-modal__done { margin: 12px 0 0; }
+.win-submit { color: #fff; background: #345d54; }
+.scores-modal button:disabled { opacity: .6; cursor: wait; }

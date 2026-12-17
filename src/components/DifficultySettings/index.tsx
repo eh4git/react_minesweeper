@@ -1,22 +1,23 @@
 import React from "react";
 import "./DifficultySetting.scss";
+import { difficulties, type Difficulty } from "../../scores";
 interface DifficultySettingsProps {
-  difficulty: string;
-  setDifficulty(difficulty: string): any;
+  difficulty: Difficulty;
+  setDifficulty(difficulty: Difficulty): void;
 }
 
 const DifficultySettings: React.FC<DifficultySettingsProps> = ({
   difficulty,
   setDifficulty,
 }) => {
-  const difficultyLevels = ["easy", "intermediate", "hard", "expert", "custom"];
   return (
     <div className="difficultySettings">
-      {difficultyLevels.map((setting) => (
+      {difficulties.map((setting) => (
         <button
           key={setting}
           onClick={() => setDifficulty(setting)}
-          className="settingBtn"
+          className={`settingBtn${difficulty === setting ? " is-selected" : ""}`}
+          aria-pressed={difficulty === setting}
         >
           {setting}
         </button>

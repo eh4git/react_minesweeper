@@ -1,67 +1,10 @@
-@import "../../styles/index.scss";
-
-.Button {
-    @include borders;
-    @include buttons;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: bold;
-    -webkit-touch-callout: none;/* iOS Safari */
-    -webkit-user-select: none;/* Safari */
-    -khtml-user-select: none;/* Konqueror HTML */
-    -moz-user-select: none;/* Old versions of Firefox */
-    -ms-user-select: none;/* Internet Explorer/Edge */
-    user-select: none; /* Non-prefixed version, currently
-                        supported by Chrome, Edge, Opera and Firefox */
-   
-
-    &.visible {
-        border-color: #7b7b7b;
-        border-width: 1px;
-
-        &.value-1 {
-            color: blue;
-        }
-
-        &.value-2 {
-            color: green;
-        }
-
-        &.value-3 {
-            color: red;
-        }
-
-        &.value-4 {
-            color: purple;
-        }
-
-        &.value-5 {
-            color: maroon;
-        }
-
-        &.value-6 {
-            color: turquoise;
-        }
-
-        &.value-7 {
-            color: black;
-        }
-
-        &.value-8 {
-            color: gray;
-        }
-    }
-
-    &.red {
-        background: red;
-    }
-
-    span {
-        margin-left: 1.5px;
-        font-size: 16px;
-    }
-
+@use "../../styles/index.scss" as *;
+.Button { @include borders(#f4f6eb, #71877a); @include buttons; width: 30px; height: 30px; display: flex; justify-content: center; align-items: center; background: #c3cdc0; font: bold 16px Tahoma, sans-serif; user-select: none; cursor: pointer;
+  &:not(.visible):hover { background: #d7dfd0; }
+  &.visible { border: 1px solid #99aa9c; background: #b2bfb1; cursor: default;
+    &.value-1 { color: #245c8c; } &.value-2 { color: #236747; } &.value-3 { color: #a13e31; } &.value-4 { color: #633c7c; } &.value-5 { color: #7d3030; } &.value-6 { color: #26727a; } &.value-7 { color: #202e2d; } &.value-8 { color: #566a60; }
+  }
+  &.red { background: #d8785f; }
+  span { font-size: 20px; line-height: 1; color: #a34030; }
+  &.visible span { color: #263e37; }
 }
