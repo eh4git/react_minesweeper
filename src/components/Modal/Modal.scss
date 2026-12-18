@@ -1,7 +1,7 @@
 .scores-modal { width: min(420px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; color: #203b37; background: #c4c9c4; border: 3px solid; border-color: #f5f7ee #495a59 #495a59 #f5f7ee; box-shadow: 8px 8px 0 #0d292f88; }
 .scores-modal::backdrop { background: #102c30b8; }
 .scores-modal__titlebar { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: linear-gradient(90deg, #193f43, #30636a); color: #f6f4dc; padding: 6px 8px 6px 12px; font-size: 11px; font-weight: bold; letter-spacing: .08em; }
-.scores-modal__titlebar button { width: 25px; height: 24px; border: 2px solid; border-color: #fff #536562 #536562 #fff; background: #d5d9cf; color: #263e37; font-size: 18px; line-height: 1; cursor: pointer; }
+.scores-modal__titlebar button { display: grid; place-items: center; flex: 0 0 25px; width: 25px; height: 24px; padding: 0; border: 2px solid; border-color: #fff #536562 #536562 #fff; background: #d5d9cf; color: #263e37; font-size: 18px; line-height: 1; letter-spacing: normal; cursor: pointer; }
 .scores-modal__content { padding: 24px; }
 .scores-modal__eyebrow { color: #526865; font: bold 11px 'Courier New', monospace; letter-spacing: .12em; margin: 0 0 8px; }
 .scores-modal h2 { font: 34px/1 Georgia, serif; letter-spacing: -.04em; margin: 0; }
