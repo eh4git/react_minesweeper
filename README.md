@@ -22,3 +22,7 @@ Create `server/.env` from `server/.env.example` and set `MONGODB_URI` to your At
 
 The game submits completed wins and shows the shared leaderboard alongside local personal bests. In development, Vite proxies `/api` to the server on port 3001; in production, route `/api` to the Express server on the same origin. These endpoints store client-submitted scores; they do not verify gameplay.
 
+
+## Vercel deployment
+
+Vercel builds the Vite frontend into `dist` and runs `api/scores.js` as a Node.js function. Set `MONGODB_URI` as a Vercel environment variable for each deployment environment; `DB_NAME` is optional and defaults to `minesweeper`. The local `server/.env` file is not deployed. If the project framework is not auto-detected, select Vite in the Vercel project settings. Use Node.js 24. Atlas network access must permit Vercel's connections. The function reuses a MongoDB connection within each warm instance.
